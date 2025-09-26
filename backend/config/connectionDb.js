@@ -2,7 +2,7 @@ const mongoose = require ("mongoose");
 
 
  const connectedDB = async()=>{
-  await mongoose.connect(process.env.CONNECTION_STRING,{
+  await mongoose.connect(process.env.MONGO_DB,{
       useNewUrlParser: true,
     useUnifiedTopology: true,
   })
